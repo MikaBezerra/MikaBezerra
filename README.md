@@ -26,7 +26,7 @@ Desenvolvedor back-end desde 2024, com foco em TypeScript e Node.js.
 ## Projeto em destaque: Golduck
 
 O **Golduck** é um app de finanças pessoais que criei para organizar as contas de casa: entradas, reserva do
-mês, despesas fixas e faturas dos cartões. No fim do mês, ele mostra quanto sobra para cada pessoa.
+mês, despesas fixas e faturas dos cartões.
 
 <table>
   <tr>
