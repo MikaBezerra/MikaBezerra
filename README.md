@@ -16,8 +16,7 @@ alocado na **Aramis**.
 </a>
 
 O **Golduck** é um app de finanças pessoais que criei para organizar as contas de casa: entradas, reserva do
-mês, despesas, faturas de cartão importadas do banco ou sincronizadas pelo Meu Pluggy (Open Finance) e o
-resumo de quanto sobra para cada pessoa.
+mês, despesas, faturas de cartão importadas do banco ou sincronizadas pelo Meu Pluggy (Open Finance).
 
 - **API** ([golduck-back](https://github.com/MikaBezerra/golduck-back)): NestJS sobre Fastify, Prisma e
   PostgreSQL. Login com JWT e refresh token em cookie httpOnly, importação de faturas em CSV e PDF,
